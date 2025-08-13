@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Tokyo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="30" r="2" fill="rgba(255,182,193,0.3)"/><circle cx="80" cy="70" r="1.5" fill="rgba(255,182,193,0.4)"/><circle cx="60" cy="20" r="1" fill="rgba(255,182,193,0.2)"/></svg>');
+        }
+
+        .header {
+            background: linear-gradient(45deg, #8b0000, #dc143c);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .about-section {
+            background: white;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #dc143c;
+        }
+
+        .about-section h2 {
+            color: #8b0000;
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+
+        .about-section p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .attractions {
+            background: white;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #ffd700;
+        }
+
+        .attractions h2 {
+            color: #8b0000;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .attractions ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .attractions li {
+            margin: 15px 0;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border-left: 3px solid #dc143c;
+        }
+
+        .attractions a {
+            color: #8b0000;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .transportation {
+            background: white;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #4169e1;
+        }
+
+        .transportation h2 {
+            color: #8b0000;
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+
+        .japanese-decoration {
+            text-align: center;
+            font-size: 2em;
+            margin: 20px 0;
+            color: #dc143c;
+        }
+
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        .simple-animation {
+            animation: fadeIn 2s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .emoji {
+            font-size: 1.5em;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🗾 Welcome to Tokyo 🗾</h1>
+        <p>The next station is Tokyo!</p>
+    </div>
+
+    <div class="container">
+        <div class="japanese-decoration">🌸 ⛩️ 🏯 🌸</div>
+
+        <div class="about-section simple-animation">
+            <h2>🏮 About Tokyo</h2>
+            <p>
+                Tokyo is the capital city of Japan, known for its modern architecture, vibrant culture, and delicious cuisine.
+                This amazing city combines ancient traditions with cutting-edge technology, creating a unique experience for visitors.
+                From traditional temples to neon-lit skyscrapers, Tokyo offers something for everyone!
+            </p>
+        </div>
+
+        <div class="attractions simple-animation">
+            <h2>🎯 Attractions</h2>
+            <ul>
+                <li>
+                    <span class="emoji">🗼</span>
+                    <a href="Tokyo Tower.html">Tokyo Tower</a> - Iconic red tower with amazing city views
+                </li>
+                <li>
+                    <span class="emoji">🚶</span>
+                    <a href="Shibuya Crossing.html">Shibuya Crossing</a> - World's busiest pedestrian crossing
+                </li>
+                <li>
+                    <span class="emoji">⛩️</span>
+                    <a href="Senso-ji Temple.html">Senso-ji Temple</a> - Tokyo's oldest and most famous temple
+                </li>
+                
+                
+            </ul>
+        </div>
+
+        <div class="transportation simple-animation">
+            <h2>🚄 Transportation</h2>
+            <p>
+                Getting around Tokyo is easy with the extensive train and subway system! 
+                The JR Yamanote Line connects all major stations, and you can use IC cards 
+                like Suica or Pasmo for convenient travel. Don't forget to try the famous 
+                bullet train (Shinkansen) for longer distances!
+            </p>
+        </div>
+
+        <div class="japanese-decoration">🍜 🎌 🥢 🍜</div>
+    </div>
+
+    <div class="footer">
+        <p>© 2025 Tokyo Guide | いらっしゃいませ (Welcome!)</p>
+    </div>
+
+    
+</body>
+</html>

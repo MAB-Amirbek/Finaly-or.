@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senso-ji Temple - Tokyo's Sacred Heart</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fafafa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #8B4513, #CD853F);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            font-weight: normal;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        .section {
+            padding: 60px 20px;
+        }
+
+        .section h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #8B4513;
+        }
+
+        .intro {
+            background: white;
+            text-align: center;
+        }
+
+        .intro p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #666;
+        }
+
+        .features {
+            background: #f8f8f8;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #8B4513;
+        }
+
+        .feature-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .stats {
+            background: #2F4F4F;
+            color: white;
+            text-align: center;
+        }
+
+        .stats h2 {
+            color: white;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .stat-item {
+            padding: 30px 20px;
+        }
+
+        .stat-item h3 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: #FFD700;
+        }
+
+        .stat-item p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .history {
+            background: white;
+        }
+
+        .history-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .history-item {
+            background: #f8f8f8;
+            padding: 30px 25px;
+            border-radius: 8px;
+            border-left: 4px solid #8B4513;
+        }
+
+        .history-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #8B4513;
+        }
+
+        .history-item p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .visit-info {
+            background: #f0f8ff;
+        }
+
+        .visit-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 30px 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .info-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #2F4F4F;
+        }
+
+        .info-card p, .info-card ul {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .info-card ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        .prayer-guide {
+            background: #4B0082;
+            color: white;
+            text-align: center;
+        }
+
+        .prayer-guide h2 {
+            color: white;
+        }
+
+        .prayer-steps {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: left;
+            background: rgba(255,255,255,0.1);
+            padding: 40px;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+
+        .prayer-steps h3 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #FFD700;
+            font-size: 1.6rem;
+        }
+
+        .prayer-steps ol {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .prayer-steps li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer h3 {
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        footer p {
+            opacity: 0.8;
+            margin-bottom: 20px;
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            opacity: 0.6;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section h2 {
+                font-size: 2rem;
+            }
+            
+            .features-grid,
+            .history-grid,
+            .visit-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Senso-ji Temple</h1>
+            <p>Tokyo's oldest and most sacred Buddhist temple since 645 AD</p>
+        </div>
+    </header>
+
+    <section class="intro section">
+        <div class="container">
+            <h2>A Sacred Journey Through Time</h2>
+            <p>
+                Located in the historic Asakusa district, Senso-ji Temple stands as Tokyo's oldest Buddhist temple and one of its most significant spiritual sites. For over 1,400 years, this sacred place has welcomed millions of pilgrims and visitors from around the world, offering a peaceful sanctuary in the heart of Japan's bustling capital. The temple is dedicated to Kannon, the Buddhist goddess of mercy, and continues to be an active place of worship and cultural celebration.
+            </p>
+        </div>
+    </section>
+
+    <section class="features section">
+        <div class="container">
+            <h2>Temple Highlights</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">⛩️</span>
+                    <h3>Kaminarimon Gate</h3>
+                    <p>The iconic Thunder Gate with its massive 700kg red lantern serves as the temple's grand entrance. This striking gate has welcomed visitors for centuries and is one of Tokyo's most photographed landmarks.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🏮</span>
+                    <h3>Nakamise-dori Street</h3>
+                    <p>Japan's oldest shopping street stretches 250 meters from Kaminarimon to the temple grounds. Traditional stalls sell temple snacks, souvenirs, and handcrafted items, continuing a tradition from the Edo period.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🏛️</span>
+                    <h3>Main Hall (Hondo)</h3>
+                    <p>The temple's main hall houses the sacred statue of Kannon and serves as the primary place of worship. Visitors come here to offer prayers, make wishes, and experience the spiritual atmosphere of this ancient sanctuary.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🗼</span>
+                    <h3>Five-Story Pagoda</h3>
+                    <p>Standing 53 meters tall, this elegant pagoda is a masterpiece of traditional Japanese architecture. The structure represents the five elements of Buddhist cosmology and contains sacred relics.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">💨</span>
+                    <h3>Incense Ritual</h3>
+                    <p>Visitors participate in the purification ritual by wafting incense smoke over themselves. This ancient practice is believed to bring healing and good fortune to those who partake.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🎋</span>
+                    <h3>Seasonal Festivals</h3>
+                    <p>Throughout the year, Senso-ji hosts vibrant festivals including the famous Sanja Matsuri, cherry blossom celebrations, and New Year ceremonies that attract millions of participants.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="history section">
+        <div class="container">
+            <h2>Rich History</h2>
+            <div class="history-grid">
+                <div class="history-item">
+                    <h3>📿 Legendary Foundation</h3>
+                    <p>According to legend, Senso-ji was founded in 645 AD when two fishermen discovered a golden statue of Kannon in the Sumida River. The local village chief recognized its sacred nature and built a temple to honor the goddess of mercy.</p>
+                </div>
+                
+                <div class="history-item">
+                    <h3>🏯 Edo Period Prosperity</h3>
+                    <p>During the Edo period (1603-1868), Senso-ji became the spiritual heart of Tokyo (then called Edo). The temple was patronized by the Tokugawa shogunate and beloved by common people, establishing its central role in Japanese society.</p>
+                </div>
+                
+                <div class="history-item">
+                    <h3>🔥 Resilience Through Adversity</h3>
+                    <p>Despite being destroyed multiple times by fires, earthquakes, and World War II bombing, Senso-ji has always been rebuilt by devoted believers. Each reconstruction has maintained the temple's traditional architecture and spiritual significance.</p>
+                </div>
+                
+                <div class="history-item">
+                    <h3>🌸 Modern Cultural Icon</h3>
+                    <p>Today, Senso-ji stands as both an active religious site and a symbol of Japanese culture. It bridges ancient traditions with modern life, serving millions of worshippers and tourists while maintaining its sacred character.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="visit-info section">
+        <div class="container">
+            <h2>Visitor Information</h2>
+            <div class="visit-grid">
+                <div class="info-card">
+                    <h3>📍 Location & Access</h3>
+                    <p><strong>Address:</strong> 2-3-1 Asakusa, Taito City, Tokyo</p>
+                    <p><strong>Nearest Station:</strong> Asakusa Station</p>
+                    <ul>
+                        <li>Tokyo Metro Ginza Line</li>
+                        <li>Toei Asakusa Line</li>
+                        <li>Tobu Skytree Line</li>
+                        <li>Tsukuba Express</li>
+                    </ul>
+                </div>
+                
+                <div class="info-card">
+                    <h3>🕐 Opening Hours</h3>
+                    <p><strong>Temple Grounds:</strong> Always open</p>
+                    <p><strong>Main Hall:</strong></p>
+                    <ul>
+                        <li>April - September: 6:00 AM - 5:00 PM</li>
+                        <li>October - March: 6:30 AM - 5:00 PM</li>
+                    </ul>
+                    <p><strong>Nakamise-dori:</strong> 9:00 AM - 7:00 PM (varies by shop)</p>
+                </div>
+                
+                <div class="info-card">
+                    <h3>💰 Admission</h3>
+                    <p><strong>Temple Visit:</strong> Free</p>
+                    <p><strong>Optional Donations:</strong> Welcome</p>
+                    <p><strong>Omamori (Charms):</strong> ¥300-¥1,000</p>
+                    <p><strong>Omikuji (Fortune):</strong> ¥100</p>
+                </div>
+                
+                <div class="info-card">
+                    <h3>📝 Visitor Tips</h3>
+                    <ul>
+                        <li>Visit early morning for fewer crowds</li>
+                        <li>Remove hats before entering main hall</li>
+                        <li>Photography allowed in most areas</li>
+                        <li>Try traditional snacks on Nakamise-dori</li>
+                        <li>Respect prayer ceremonies in progress</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="prayer-guide section">
+        <div class="container">
+            <h2>Prayer Guide</h2>
+            <div class="prayer-steps">
+                <h3>How to Pray at Senso-ji</h3>
+                <ol>
+                    <li><strong>Purification:</strong> Waft incense smoke over yourself for cleansing</li>
+                    <li><strong>Offering:</strong> Toss a coin (any amount) into the offering box</li>
+                    <li><strong>Bell:</strong> Ring the bell gently to call the attention of Kannon</li>
+                    <li><strong>Bowing:</strong> Bow twice deeply to show respect</li>
+                    <li><strong>Clapping:</strong> Clap your hands twice to purify them</li>
+                    <li><strong>Prayer:</strong> Offer your prayer silently with a sincere heart</li>
+                    <li><strong>Final Bow:</strong> Bow once more before leaving</li>
+                    <li><strong>Gratitude:</strong> Leave with appreciation for Kannon's blessings</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h3>Experience Sacred Peace</h3>
+            <p>Where ancient wisdom meets modern seekers in the heart of Tokyo</p>
+            <div class="copyright">
+                <p>&copy; 2025 Senso-ji Temple Guide. May all beings find peace and enlightenment.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
